@@ -1,0 +1,14 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { background: var(--bg); }
+body { font-family: "PanelSans", "Nanum Gothic", "NanumGothic", "나눔고딕", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; color: #3a3330; }
+.abs { position: absolute; overflow: hidden; }
+.band {
+  background: var(--main); color: #fff; font-weight: 700;
+  letter-spacing: 0.08em; display: flex; align-items: center; padding-left: 3mm;
+}
+.body-text { line-height: 1.6; white-space: pre-wrap; word-break: keep-all; overflow-wrap: anywhere; }
+.caption { text-align: center; color: #5a4d48; white-space: nowrap; text-overflow: ellipsis; }
+.title { font-family: "PanelBrush", "Nanum Brush Script", "나눔손글씨 붓", serif; color: var(--main); line-height: 1.05; white-space: nowrap; }
+.subtitle { font-weight: 700; letter-spacing: 0.25em; color: #3a3330; }
+.info { text-align: right; line-height: 1.5; color: #3a3330; }
+img { position: absolute; display: block; }

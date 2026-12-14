@@ -1,0 +1,32 @@
+{
+  "page_mm": [1000, 2000],
+  "bleed_mm": 3,
+  "margin_mm": 20,
+  "gap_mm": 6,
+  "zones": {
+    "01": {"folder": "01_title", "title": "", "kind": "title"},
+    "02": {"folder": "02_site", "title": "SITE ANALYSIS", "kind": "text"},
+    "03": {"folder": "03_concept", "title": "CONCEPT · RESEARCH", "kind": "text"},
+    "04": {"folder": "04_mass", "title": "MASS PROCESS · PROGRAM", "kind": "text"},
+    "05": {"folder": "05_siteplan", "title": "SITE PLAN", "kind": "image"},
+    "06": {"folder": "06_zoning", "title": "ZONING", "kind": "image"},
+    "07": {"folder": "07_views", "title": "UNIT PLAN · VIEW · ISOMETRIC", "kind": "image"},
+    "08": {"folder": "08_floorplans", "title": "FLOOR PLANS", "kind": "image"},
+    "09": {"folder": "09_safety", "title": "SAFETY & UNIVERSAL DESIGN", "kind": "text"},
+    "10": {"folder": "10_eco", "title": "ECO & MATERIALS", "kind": "image"},
+    "11": {"folder": "11_section", "title": "SECTION · ELEVATION", "kind": "image"}
+  },
+  "tree": {
+    "dir": "col",
+    "children": [
+      {"dir": "row", "size": 17, "children": [{"zone": "01", "size": 70}, {"zone": "02", "size": 30}]},
+      {"dir": "row", "size": 17, "children": [{"zone": "03", "size": 50}, {"zone": "04", "size": 50}]},
+      {"dir": "row", "size": 14, "children": [{"zone": "05", "size": 50}, {"zone": "06", "size": 50}]},
+      {"dir": "row", "size": 32, "children": [
+        {"dir": "col", "size": 70, "children": [{"zone": "07", "size": 72}, {"zone": "09", "size": 28}]},
+        {"zone": "08", "size": 30}
+      ]},
+      {"dir": "row", "size": 20, "children": [{"zone": "10", "size": 46}, {"zone": "11", "size": 54}]}
+    ]
+  }
+}

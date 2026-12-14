@@ -1,0 +1,12 @@
+{
+  "name": "arch-panel",
+  "version": "1.0.0",
+  "description": "건축 과제 자료 폴더로 1000×2000mm 인쇄용 발표 패널 PDF 한 장을 만든다.",
+  "author": {
+    "name": "slkamg0-ai"
+  },
+  "homepage": "https://github.com/slkamg0-ai/arch-panel",
+  "repository": "https://github.com/slkamg0-ai/arch-panel",
+  "license": "MIT",
+  "keywords": ["architecture", "panel", "pdf", "건축", "패널"]
+}

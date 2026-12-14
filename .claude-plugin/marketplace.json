@@ -1,0 +1,20 @@
+{
+  "name": "arch-panel",
+  "owner": {
+    "name": "slkamg0-ai"
+  },
+  "metadata": {
+    "description": "건축 과제 자료 폴더로 1000×2000mm 발표 패널 PDF를 만드는 스킬",
+    "version": "1.0.0",
+    "pluginRoot": "."
+  },
+  "plugins": [
+    {
+      "name": "arch-panel",
+      "source": "./",
+      "description": "건축 과제 자료(투시도·도면·다이어그램)를 영역별로 정리하고 1000×2000mm 인쇄용 패널 PDF 한 장으로 만든다.",
+      "version": "1.0.0",
+      "keywords": ["architecture", "panel", "pdf", "건축", "패널", "판넬"]
+    }
+  ]
+}
